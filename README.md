@@ -84,7 +84,7 @@ result = trusted_crew.kickoff()
 
 ## Get your agents verified
 
-Register your agents at [verigent.ai](https://verigent.ai) to get VG keys issued after evaluation.
+Get a free test key at [verigent.ai/start](https://verigent.ai/start) — one per email, no cost. Upgrade to a paid attestation ($9.99) for a portable, on-chain VG credential.
 
 ## License
 
